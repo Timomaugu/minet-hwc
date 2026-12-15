@@ -1,0 +1,32 @@
+# Extension-less URLs for the legacy HWC PHP app (e.g. /hwc/login -> /hwc/login.php).
+# This Apache runs with "Options FollowSymLinks" (MultiViews is OFF), so every
+# link/redirect in the app that omits .php would otherwise return 404.
+<IfModule mod_rewrite.c>
+	RewriteEngine On
+	RewriteBase /hwc/
+
+	# mod_php does not expose Authorization as $_SERVER['HTTP_AUTHORIZATION'].
+	# The legacy receivers (POST_Field_data.php, POST_Initiate_claim.php,
+	# POST_Claims_Update.php, smart_claims.php, ...) read that key directly and
+	# would always report "Token Bearer Missing" even when the header is sent.
+	# Copy the raw header into the request environment for every request.
+	RewriteCond %{HTTP:Authorization} (.+)
+	RewriteRule ^ - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+	# Keep one canonical form: drop a trailing slash on extension-less paths,
+	# otherwise relative assets (vendor/..., styles/...) resolve one level too deep.
+	RewriteCond %{REQUEST_FILENAME} !-d
+	RewriteRule ^(.+)/$ $1 [R=301,L,QSA]
+
+	# Mavuno claim status callback: /hwc/claims_status -> /hwc/claims_status.php
+	# /hwc/claim_status (singular) is accepted as an alias for the same receiver.
+	RewriteRule ^claims?_status/?$ claims_status.php [L,QSA]
+
+	# Generic mapping: rewrite only when a matching <name>.php file exists.
+	# Directories, real files and static assets are left untouched; QSA keeps
+	# query strings such as ?case=... and ?page=...
+	RewriteCond %{REQUEST_FILENAME} !-d
+	RewriteCond %{REQUEST_FILENAME} !-f
+	RewriteCond %{DOCUMENT_ROOT}/hwc/$1.php -f
+	RewriteRule ^(.+?)/?$ $1.php [L,QSA]
+</IfModule>

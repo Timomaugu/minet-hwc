@@ -1,0 +1,792 @@
+[INFO: 2026-11-19 17:04:03] Receipt of Data 
+[INFO: 2026-11-19 17:04:03] =========================================================================== 
+[INFO: 2026-11-19 17:04:03] =========================================================================== 
+[INFO: 2026-11-19 17:04:03] Data Received '{
+  "amount": 73000,
+  "cvo_name": "Van Vinc",
+  "cvo_id_no": "23903982",
+  "claimant_id": "52626266",
+  "constituency": "Igembe",
+  "mpesa_number": "254712363900",
+  "claimant_name": "Anita Johnson Denzels",
+  "type_of_claim": "Livestock Predation",
+  "claim_identity": "TAS11534",
+  "source_of_data": "Pula",
+  "amount_currency": "KES",
+  "claimant_gender": "female",
+  "cvo_phone_number": "+254718999222",
+  "payments_details": [
+    {
+      "bank_name": "Equity",
+      "swift_code": "3000",
+      "branch_name": "Meru",
+      "account_name": "Anita Johnson Denzels",
+      "account_number": "902389283943"
+    }
+  ],
+  "claimant_location": "Something description",
+  "unique_identifier": "28342762-5b79-42cc-b44a-8f0bfa25f07f",
+  "claimant_telephone": "+254715646496",
+  "claimant_occupation": null,
+  "crop_damage_details": null,
+  "human_death_details": null,
+  "kws_officer_details": {
+    "name": "Van",
+    "report": null,
+    "station": "Meru",
+    "ob_number": "5363666",
+    "designation": "Ranger",
+    "force_number": "52626",
+    "phone_number": "+254712457845"
+  },
+  "next_of_kin_details": {
+    "name": "Johnson Denzel",
+    "gender": null,
+    "address": "Hospital",
+    "id_number": "2626377",
+    "occupation": null,
+    "phone_number": "+254715463549",
+    "copy_of_id_card_back_side": null,
+    "copy_of_id_card_front_side": {
+      "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_next_of_kin_id_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_next_of_kin_id_photo_35.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=dd2304c40c7308d4b05436b225094ca03bcc074a50444a8cb6b75e4f6abbbdf6",
+      "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_next_of_kin_id_photo_35.jpg",
+      "file_type": "Image"
+    },
+    "relationship_with_claimant": "Spouse"
+  },
+  "nps_officer_details": null,
+  "verification_status": "Approved",
+  "human_injury_details": null,
+  "verification_comment": "This is approved",
+  "verification_reports": [],
+  "claimant_gps_location": "-1.34979, 36.6654794",
+  "claim_reference_number": "BCD0002",
+  "medical_officer_details": null,
+  "claimant_location_landmark": "Airstrip",
+  "livestock_predation_details": {
+    "damage_caused": [
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_carcass_evidence_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_photo_36.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=16af1181295395df35db264060ccba170c47d99895e1cad5df0e67ea0534cdab",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_photo_36.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_carcass_evidence_video/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_video_37.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=529d266ac0237dc81ef6b787a9b5ac0ceb71e848a2de6b341fa0bc44b5e9ce1a",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_video_37.mp4",
+        "file_type": "Video"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_bite_marks_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_bite_marks_photo_40.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=f52e0cbe36f75d106553db87a230e0c46b6719d703ed1c456543ea63b0555b82",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_bite_marks_photo_40.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_footprints_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_footprints_photo_39.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=9f03c3bd1a6eae5172b03fcab8e4b4e21e4594327890ac159f949b3371e8cb7c",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_footprints_photo_39.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_incident_site_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_incident_site_photo_41.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=64c52fd4f99710bd6c317cf5bf051f5989d2d34649f96f432037c8e2840cd5fa",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_incident_site_photo_41.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_claimant_testimony_video/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_testimony_video_46.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=5b5a56d7336e4a82af2835506ab9d78d24dddbb266001495e1c8449fce69cf80",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_testimony_video_46.mp4",
+        "file_type": "Video"
+      }
+    ],
+    "livestock_name": [
+      "cattle",
+      "goats"
+    ],
+    "incident_chronology": "Something very strange happened that evening",
+    "location_of_incidence": "Something description",
+    "date_time_of_occurrence": "2026-11-13 13:21:00Z",
+    "estimated_value_of_loss": 300000,
+    "wild_animal_responsible": [
+      "Buffalo"
+    ],
+    "number_of_livestock_dead": 25,
+    "veterinary_officer_report": [
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_veterinary_report_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_veterinary_report_photo_38.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=1a2c971de13eb978b7cb9706dfe40a87989246787977e1d39e6def50ad130b64",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_veterinary_report_photo_38.jpg",
+        "file_type": "Image"
+      }
+    ],
+    "mitigation_measures_photos": [
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo_42.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=3e2c1b5886608e83e99bba75a77b6d5c82762054d001ebd3c640191b37375537",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo_42.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo2/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo2_43.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=93e38f8cdfd1825b560f721f16487b70f89aab522c107349a5839249f0cd96ea",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo2_43.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo3/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo3_44.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=ae0d73f28b830b8cc922df305e710751d7c6039634590d3767d9805e1dc2f05a",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo3_44.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo4/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo4_45.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=334ef83b800e8235602531883b267608c52e6803ce989f85507773ab4e6f13c6",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo4_45.jpg",
+        "file_type": "Image"
+      }
+    ],
+    "estimated_salvageable_value": null,
+    "number_of_livestock_injured": 0,
+    "number_of_livestock_affected": 25,
+    "incident_area_gps_coordinates": "-1.34979, 36.6654794",
+    "gender_of_the_predated_animals": "5",
+    "mitigation_measures_description": [
+      "fencing"
+    ]
+  },
+  "property_destruction_details": null,
+  "claimant_copy_of_id_card_back_side": null,
+  "claimant_copy_of_id_card_front_side": {
+    "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_claimant_id_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_id_photo_34.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=db4ad529e9c806dd50fad986d869c6c82639ecbef9445d2dab2634905d979015",
+    "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_id_photo_34.jpg",
+    "file_type": "Image"
+  },
+  "date_and_time_of_incident_occurrence": "2026-11-13 13:21:00Z"
+}'
+[INFO: 2026-11-19 17:08:18] Receipt of Data 
+[INFO: 2026-11-19 17:08:18] =========================================================================== 
+[INFO: 2026-11-19 17:08:18] =========================================================================== 
+[INFO: 2026-11-19 17:08:18] Data Received '{
+  "amount": 73000,
+  "cvo_name": "Van Vinc",
+  "cvo_id_no": "23903982",
+  "claimant_id": "52626266",
+  "constituency": "Igembe",
+  "mpesa_number": "254712363900",
+  "claimant_name": "Anita Johnson Denzels",
+  "type_of_claim": "Livestock Predation",
+  "claim_identity": "TAS11534",
+  "source_of_data": "Pula",
+  "amount_currency": "KES",
+  "claimant_gender": "female",
+  "cvo_phone_number": "+254718999222",
+  "payments_details": [
+    {
+      "bank_name": "Equity",
+      "swift_code": "3000",
+      "branch_name": "Meru",
+      "account_name": "Anita Johnson Denzels",
+      "account_number": "902389283943"
+    }
+  ],
+  "claimant_location": "Something description",
+  "unique_identifier": "28342762-5b79-42cc-b44a-8f0bfa25f07f",
+  "claimant_telephone": "+254715646496",
+  "claimant_occupation": null,
+  "crop_damage_details": null,
+  "human_death_details": null,
+  "kws_officer_details": {
+    "name": "Van",
+    "report": null,
+    "station": "Meru",
+    "ob_number": "5363666",
+    "designation": "Ranger",
+    "force_number": "52626",
+    "phone_number": "+254712457845"
+  },
+  "next_of_kin_details": {
+    "name": "Johnson Denzel",
+    "gender": null,
+    "address": "Hospital",
+    "id_number": "2626377",
+    "occupation": null,
+    "phone_number": "+254715463549",
+    "copy_of_id_card_back_side": null,
+    "copy_of_id_card_front_side": {
+      "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_next_of_kin_id_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_next_of_kin_id_photo_35.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=dd2304c40c7308d4b05436b225094ca03bcc074a50444a8cb6b75e4f6abbbdf6",
+      "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_next_of_kin_id_photo_35.jpg",
+      "file_type": "Image"
+    },
+    "relationship_with_claimant": "Spouse"
+  },
+  "nps_officer_details": null,
+  "verification_status": "Approved",
+  "human_injury_details": null,
+  "verification_comment": "This is approved",
+  "verification_reports": [],
+  "claimant_gps_location": "-1.34979, 36.6654794",
+  "claim_reference_number": "BCD0002",
+  "medical_officer_details": null,
+  "claimant_location_landmark": "Airstrip",
+  "livestock_predation_details": {
+    "damage_caused": [
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_carcass_evidence_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_photo_36.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=16af1181295395df35db264060ccba170c47d99895e1cad5df0e67ea0534cdab",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_photo_36.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_carcass_evidence_video/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_video_37.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=529d266ac0237dc81ef6b787a9b5ac0ceb71e848a2de6b341fa0bc44b5e9ce1a",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_video_37.mp4",
+        "file_type": "Video"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_bite_marks_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_bite_marks_photo_40.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=f52e0cbe36f75d106553db87a230e0c46b6719d703ed1c456543ea63b0555b82",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_bite_marks_photo_40.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_footprints_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_footprints_photo_39.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=9f03c3bd1a6eae5172b03fcab8e4b4e21e4594327890ac159f949b3371e8cb7c",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_footprints_photo_39.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_incident_site_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_incident_site_photo_41.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=64c52fd4f99710bd6c317cf5bf051f5989d2d34649f96f432037c8e2840cd5fa",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_incident_site_photo_41.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_claimant_testimony_video/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_testimony_video_46.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=5b5a56d7336e4a82af2835506ab9d78d24dddbb266001495e1c8449fce69cf80",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_testimony_video_46.mp4",
+        "file_type": "Video"
+      }
+    ],
+    "livestock_name": [
+      "cattle",
+      "goats"
+    ],
+    "incident_chronology": "Something very strange happened that evening",
+    "location_of_incidence": "Something description",
+    "date_time_of_occurrence": "2026-11-13 13:21:00Z",
+    "estimated_value_of_loss": 300000,
+    "wild_animal_responsible": [
+      "Buffalo"
+    ],
+    "number_of_livestock_dead": 25,
+    "veterinary_officer_report": [
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_veterinary_report_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_veterinary_report_photo_38.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=1a2c971de13eb978b7cb9706dfe40a87989246787977e1d39e6def50ad130b64",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_veterinary_report_photo_38.jpg",
+        "file_type": "Image"
+      }
+    ],
+    "mitigation_measures_photos": [
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo_42.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=3e2c1b5886608e83e99bba75a77b6d5c82762054d001ebd3c640191b37375537",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo_42.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo2/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo2_43.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=93e38f8cdfd1825b560f721f16487b70f89aab522c107349a5839249f0cd96ea",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo2_43.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo3/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo3_44.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=ae0d73f28b830b8cc922df305e710751d7c6039634590d3767d9805e1dc2f05a",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo3_44.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo4/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo4_45.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=334ef83b800e8235602531883b267608c52e6803ce989f85507773ab4e6f13c6",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo4_45.jpg",
+        "file_type": "Image"
+      }
+    ],
+    "estimated_salvageable_value": null,
+    "number_of_livestock_injured": 0,
+    "number_of_livestock_affected": 25,
+    "incident_area_gps_coordinates": "-1.34979, 36.6654794",
+    "gender_of_the_predated_animals": "5",
+    "mitigation_measures_description": [
+      "fencing"
+    ]
+  },
+  "property_destruction_details": null,
+  "claimant_copy_of_id_card_back_side": null,
+  "claimant_copy_of_id_card_front_side": {
+    "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_claimant_id_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_id_photo_34.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=db4ad529e9c806dd50fad986d869c6c82639ecbef9445d2dab2634905d979015",
+    "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_id_photo_34.jpg",
+    "file_type": "Image"
+  },
+  "date_and_time_of_incident_occurrence": "2026-11-13 13:21:00Z"
+}
+'
+[INFO: 2026-11-19 17:09:27] Receipt of Data 
+[INFO: 2026-11-19 17:09:27] =========================================================================== 
+[INFO: 2026-11-19 17:09:27] =========================================================================== 
+[INFO: 2026-11-19 17:09:27] Data Received '{
+  "amount": 73000,
+  "cvo_name": "Van Vinc",
+  "cvo_id_no": "23903982",
+  "claimant_id": "52626266",
+  "constituency": "Igembe",
+  "mpesa_number": "254712363900",
+  "claimant_name": "Anita Johnson Denzels",
+  "type_of_claim": "Livestock Predation",
+  "claim_identity": "TAS11534",
+  "source_of_data": "Pula",
+  "amount_currency": "KES",
+  "claimant_gender": "female",
+  "cvo_phone_number": "+254718999222",
+  "payments_details": [
+    {
+      "bank_name": "Equity",
+      "swift_code": "3000",
+      "branch_name": "Meru",
+      "account_name": "Anita Johnson Denzels",
+      "account_number": "902389283943"
+    }
+  ],
+  "claimant_location": "Something description",
+  "unique_identifier": "28342762-5b79-42cc-b44a-8f0bfa25f07f",
+  "claimant_telephone": "+254715646496",
+  "claimant_occupation": null,
+  "crop_damage_details": null,
+  "human_death_details": null,
+  "kws_officer_details": {
+    "name": "Van",
+    "report": null,
+    "station": "Meru",
+    "ob_number": "5363666",
+    "designation": "Ranger",
+    "force_number": "52626",
+    "phone_number": "+254712457845"
+  },
+  "next_of_kin_details": {
+    "name": "Johnson Denzel",
+    "gender": null,
+    "address": "Hospital",
+    "id_number": "2626377",
+    "occupation": null,
+    "phone_number": "+254715463549",
+    "copy_of_id_card_back_side": null,
+    "copy_of_id_card_front_side": {
+      "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_next_of_kin_id_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_next_of_kin_id_photo_35.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=dd2304c40c7308d4b05436b225094ca03bcc074a50444a8cb6b75e4f6abbbdf6",
+      "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_next_of_kin_id_photo_35.jpg",
+      "file_type": "Image"
+    },
+    "relationship_with_claimant": "Spouse"
+  },
+  "nps_officer_details": null,
+  "verification_status": "Approved",
+  "human_injury_details": null,
+  "verification_comment": "This is approved",
+  "verification_reports": [],
+  "claimant_gps_location": "-1.34979, 36.6654794",
+  "claim_reference_number": "BCD0002",
+  "medical_officer_details": null,
+  "claimant_location_landmark": "Airstrip",
+  "livestock_predation_details": {
+    "damage_caused": [
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_carcass_evidence_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_photo_36.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=16af1181295395df35db264060ccba170c47d99895e1cad5df0e67ea0534cdab",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_photo_36.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_carcass_evidence_video/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_video_37.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=529d266ac0237dc81ef6b787a9b5ac0ceb71e848a2de6b341fa0bc44b5e9ce1a",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_video_37.mp4",
+        "file_type": "Video"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_bite_marks_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_bite_marks_photo_40.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=f52e0cbe36f75d106553db87a230e0c46b6719d703ed1c456543ea63b0555b82",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_bite_marks_photo_40.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_footprints_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_footprints_photo_39.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=9f03c3bd1a6eae5172b03fcab8e4b4e21e4594327890ac159f949b3371e8cb7c",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_footprints_photo_39.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_incident_site_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_incident_site_photo_41.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=64c52fd4f99710bd6c317cf5bf051f5989d2d34649f96f432037c8e2840cd5fa",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_incident_site_photo_41.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_claimant_testimony_video/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_testimony_video_46.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=5b5a56d7336e4a82af2835506ab9d78d24dddbb266001495e1c8449fce69cf80",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_testimony_video_46.mp4",
+        "file_type": "Video"
+      }
+    ],
+    "livestock_name": [
+      "cattle",
+      "goats"
+    ],
+    "incident_chronology": "Something very strange happened that evening",
+    "location_of_incidence": "Something description",
+    "date_time_of_occurrence": "2026-11-13 13:21:00Z",
+    "estimated_value_of_loss": 300000,
+    "wild_animal_responsible": [
+      "Buffalo"
+    ],
+    "number_of_livestock_dead": 25,
+    "veterinary_officer_report": [
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_veterinary_report_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_veterinary_report_photo_38.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=1a2c971de13eb978b7cb9706dfe40a87989246787977e1d39e6def50ad130b64",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_veterinary_report_photo_38.jpg",
+        "file_type": "Image"
+      }
+    ],
+    "mitigation_measures_photos": [
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo_42.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=3e2c1b5886608e83e99bba75a77b6d5c82762054d001ebd3c640191b37375537",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo_42.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo2/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo2_43.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=93e38f8cdfd1825b560f721f16487b70f89aab522c107349a5839249f0cd96ea",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo2_43.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo3/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo3_44.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=ae0d73f28b830b8cc922df305e710751d7c6039634590d3767d9805e1dc2f05a",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo3_44.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo4/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo4_45.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=334ef83b800e8235602531883b267608c52e6803ce989f85507773ab4e6f13c6",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo4_45.jpg",
+        "file_type": "Image"
+      }
+    ],
+    "estimated_salvageable_value": null,
+    "number_of_livestock_injured": 0,
+    "number_of_livestock_affected": 25,
+    "incident_area_gps_coordinates": "-1.34979, 36.6654794",
+    "gender_of_the_predated_animals": "5",
+    "mitigation_measures_description": [
+      "fencing"
+    ]
+  },
+  "property_destruction_details": null,
+  "claimant_copy_of_id_card_back_side": null,
+  "claimant_copy_of_id_card_front_side": {
+    "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_claimant_id_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_id_photo_34.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=db4ad529e9c806dd50fad986d869c6c82639ecbef9445d2dab2634905d979015",
+    "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_id_photo_34.jpg",
+    "file_type": "Image"
+  },
+  "date_and_time_of_incident_occurrence": "2026-11-13 13:21:00Z"
+}
+'
+[INFO: 2026-11-19 17:09:27] verification_status Approved
+[INFO: 2026-11-19 17:10:27] Receipt of Data 
+[INFO: 2026-11-19 17:10:27] =========================================================================== 
+[INFO: 2026-11-19 17:10:27] =========================================================================== 
+[INFO: 2026-11-19 17:10:27] Data Received '{
+  "amount": 73000,
+  "cvo_name": "Van Vinc",
+  "cvo_id_no": "23903982",
+  "claimant_id": "52626266",
+  "constituency": "Igembe",
+  "mpesa_number": "254712363900",
+  "claimant_name": "Anita Johnson Denzels",
+  "type_of_claim": "Livestock Predation",
+  "claim_identity": "TAS11534",
+  "source_of_data": "Pula",
+  "amount_currency": "KES",
+  "claimant_gender": "female",
+  "cvo_phone_number": "+254718999222",
+  "payments_details": [
+    {
+      "bank_name": "Equity",
+      "swift_code": "3000",
+      "branch_name": "Meru",
+      "account_name": "Anita Johnson Denzels",
+      "account_number": "902389283943"
+    }
+  ],
+  "claimant_location": "Something description",
+  "unique_identifier": "28342762-5b79-42cc-b44a-8f0bfa25f07f",
+  "claimant_telephone": "+254715646496",
+  "claimant_occupation": null,
+  "crop_damage_details": null,
+  "human_death_details": null,
+  "kws_officer_details": {
+    "name": "Van",
+    "report": null,
+    "station": "Meru",
+    "ob_number": "5363666",
+    "designation": "Ranger",
+    "force_number": "52626",
+    "phone_number": "+254712457845"
+  },
+  "next_of_kin_details": {
+    "name": "Johnson Denzel",
+    "gender": null,
+    "address": "Hospital",
+    "id_number": "2626377",
+    "occupation": null,
+    "phone_number": "+254715463549",
+    "copy_of_id_card_back_side": null,
+    "copy_of_id_card_front_side": {
+      "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_next_of_kin_id_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_next_of_kin_id_photo_35.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=dd2304c40c7308d4b05436b225094ca03bcc074a50444a8cb6b75e4f6abbbdf6",
+      "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_next_of_kin_id_photo_35.jpg",
+      "file_type": "Image"
+    },
+    "relationship_with_claimant": "Spouse"
+  },
+  "nps_officer_details": null,
+  "verification_status": "Approved",
+  "human_injury_details": null,
+  "verification_comment": "This is approved",
+  "verification_reports": [],
+  "claimant_gps_location": "-1.34979, 36.6654794",
+  "claim_reference_number": "BCD0002",
+  "medical_officer_details": null,
+  "claimant_location_landmark": "Airstrip",
+  "livestock_predation_details": {
+    "damage_caused": [
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_carcass_evidence_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_photo_36.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=16af1181295395df35db264060ccba170c47d99895e1cad5df0e67ea0534cdab",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_photo_36.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_carcass_evidence_video/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_video_37.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=529d266ac0237dc81ef6b787a9b5ac0ceb71e848a2de6b341fa0bc44b5e9ce1a",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_video_37.mp4",
+        "file_type": "Video"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_bite_marks_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_bite_marks_photo_40.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=f52e0cbe36f75d106553db87a230e0c46b6719d703ed1c456543ea63b0555b82",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_bite_marks_photo_40.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_footprints_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_footprints_photo_39.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=9f03c3bd1a6eae5172b03fcab8e4b4e21e4594327890ac159f949b3371e8cb7c",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_footprints_photo_39.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_incident_site_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_incident_site_photo_41.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=64c52fd4f99710bd6c317cf5bf051f5989d2d34649f96f432037c8e2840cd5fa",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_incident_site_photo_41.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_claimant_testimony_video/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_testimony_video_46.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=5b5a56d7336e4a82af2835506ab9d78d24dddbb266001495e1c8449fce69cf80",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_testimony_video_46.mp4",
+        "file_type": "Video"
+      }
+    ],
+    "livestock_name": [
+      "cattle",
+      "goats"
+    ],
+    "incident_chronology": "Something very strange happened that evening",
+    "location_of_incidence": "Something description",
+    "date_time_of_occurrence": "2026-11-13 13:21:00Z",
+    "estimated_value_of_loss": 300000,
+    "wild_animal_responsible": [
+      "Buffalo"
+    ],
+    "number_of_livestock_dead": 25,
+    "veterinary_officer_report": [
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_veterinary_report_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_veterinary_report_photo_38.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=1a2c971de13eb978b7cb9706dfe40a87989246787977e1d39e6def50ad130b64",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_veterinary_report_photo_38.jpg",
+        "file_type": "Image"
+      }
+    ],
+    "mitigation_measures_photos": [
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo_42.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=3e2c1b5886608e83e99bba75a77b6d5c82762054d001ebd3c640191b37375537",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo_42.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo2/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo2_43.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=93e38f8cdfd1825b560f721f16487b70f89aab522c107349a5839249f0cd96ea",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo2_43.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo3/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo3_44.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=ae0d73f28b830b8cc922df305e710751d7c6039634590d3767d9805e1dc2f05a",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo3_44.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo4/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo4_45.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=334ef83b800e8235602531883b267608c52e6803ce989f85507773ab4e6f13c6",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo4_45.jpg",
+        "file_type": "Image"
+      }
+    ],
+    "estimated_salvageable_value": null,
+    "number_of_livestock_injured": 0,
+    "number_of_livestock_affected": 25,
+    "incident_area_gps_coordinates": "-1.34979, 36.6654794",
+    "gender_of_the_predated_animals": "5",
+    "mitigation_measures_description": [
+      "fencing"
+    ]
+  },
+  "property_destruction_details": null,
+  "claimant_copy_of_id_card_back_side": null,
+  "claimant_copy_of_id_card_front_side": {
+    "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_claimant_id_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_id_photo_34.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=db4ad529e9c806dd50fad986d869c6c82639ecbef9445d2dab2634905d979015",
+    "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_id_photo_34.jpg",
+    "file_type": "Image"
+  },
+  "date_and_time_of_incident_occurrence": "2026-11-13 13:21:00Z"
+}
+'
+[INFO: 2026-11-19 17:10:27] verification_status Approved
+[INFO: 2026-11-19 17:13:39] Receipt of Data 
+[INFO: 2026-11-19 17:13:39] =========================================================================== 
+[INFO: 2026-11-19 17:13:39] =========================================================================== 
+[INFO: 2026-11-19 17:13:39] Data Received '{
+  "amount": 73000,
+  "cvo_name": "Van Vinc",
+  "cvo_id_no": "23903982",
+  "claimant_id": "52626266",
+  "constituency": "Igembe",
+  "mpesa_number": "254712363900",
+  "claimant_name": "Anita Johnson Denzels",
+  "type_of_claim": "Livestock Predation",
+  "claim_identity": "TAS11534",
+  "source_of_data": "Pula",
+  "amount_currency": "KES",
+  "claimant_gender": "female",
+  "cvo_phone_number": "+254718999222",
+  "payments_details": [
+    {
+      "bank_name": "Equity",
+      "swift_code": "3000",
+      "branch_name": "Meru",
+      "account_name": "Anita Johnson Denzels",
+      "account_number": "902389283943"
+    }
+  ],
+  "claimant_location": "Something description",
+  "unique_identifier": "28342762-5b79-42cc-b44a-8f0bfa25f07f",
+  "claimant_telephone": "+254715646496",
+  "claimant_occupation": null,
+  "crop_damage_details": null,
+  "human_death_details": null,
+  "kws_officer_details": {
+    "name": "Van",
+    "report": null,
+    "station": "Meru",
+    "ob_number": "5363666",
+    "designation": "Ranger",
+    "force_number": "52626",
+    "phone_number": "+254712457845"
+  },
+  "next_of_kin_details": {
+    "name": "Johnson Denzel",
+    "gender": null,
+    "address": "Hospital",
+    "id_number": "2626377",
+    "occupation": null,
+    "phone_number": "+254715463549",
+    "copy_of_id_card_back_side": null,
+    "copy_of_id_card_front_side": {
+      "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_next_of_kin_id_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_next_of_kin_id_photo_35.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=dd2304c40c7308d4b05436b225094ca03bcc074a50444a8cb6b75e4f6abbbdf6",
+      "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_next_of_kin_id_photo_35.jpg",
+      "file_type": "Image"
+    },
+    "relationship_with_claimant": "Spouse"
+  },
+  "nps_officer_details": null,
+  "verification_status": "Approved",
+  "human_injury_details": null,
+  "verification_comment": "This is approved",
+  "verification_reports": [],
+  "claimant_gps_location": "-1.34979, 36.6654794",
+  "claim_reference_number": "BCD0002",
+  "medical_officer_details": null,
+  "claimant_location_landmark": "Airstrip",
+  "livestock_predation_details": {
+    "damage_caused": [
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_carcass_evidence_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_photo_36.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=16af1181295395df35db264060ccba170c47d99895e1cad5df0e67ea0534cdab",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_photo_36.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_carcass_evidence_video/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_video_37.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=529d266ac0237dc81ef6b787a9b5ac0ceb71e848a2de6b341fa0bc44b5e9ce1a",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_carcass_evidence_video_37.mp4",
+        "file_type": "Video"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_bite_marks_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_bite_marks_photo_40.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=f52e0cbe36f75d106553db87a230e0c46b6719d703ed1c456543ea63b0555b82",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_bite_marks_photo_40.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_footprints_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_footprints_photo_39.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=9f03c3bd1a6eae5172b03fcab8e4b4e21e4594327890ac159f949b3371e8cb7c",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_footprints_photo_39.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_incident_site_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_incident_site_photo_41.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=64c52fd4f99710bd6c317cf5bf051f5989d2d34649f96f432037c8e2840cd5fa",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_incident_site_photo_41.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_claimant_testimony_video/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_testimony_video_46.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=5b5a56d7336e4a82af2835506ab9d78d24dddbb266001495e1c8449fce69cf80",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_testimony_video_46.mp4",
+        "file_type": "Video"
+      }
+    ],
+    "livestock_name": [
+      "cattle",
+      "goats"
+    ],
+    "incident_chronology": "Something very strange happened that evening",
+    "location_of_incidence": "Something description",
+    "date_time_of_occurrence": "2026-11-13 13:21:00Z",
+    "estimated_value_of_loss": 300000,
+    "wild_animal_responsible": [
+      "Buffalo"
+    ],
+    "number_of_livestock_dead": 25,
+    "veterinary_officer_report": [
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_veterinary_report_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_veterinary_report_photo_38.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=1a2c971de13eb978b7cb9706dfe40a87989246787977e1d39e6def50ad130b64",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_veterinary_report_photo_38.jpg",
+        "file_type": "Image"
+      }
+    ],
+    "mitigation_measures_photos": [
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo_42.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=3e2c1b5886608e83e99bba75a77b6d5c82762054d001ebd3c640191b37375537",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo_42.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo2/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo2_43.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=93e38f8cdfd1825b560f721f16487b70f89aab522c107349a5839249f0cd96ea",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo2_43.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo3/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo3_44.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=ae0d73f28b830b8cc922df305e710751d7c6039634590d3767d9805e1dc2f05a",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo3_44.jpg",
+        "file_type": "Image"
+      },
+      {
+        "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_mitigation_measures_photo4/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo4_45.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=334ef83b800e8235602531883b267608c52e6803ce989f85507773ab4e6f13c6",
+        "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_mitigation_measures_photo4_45.jpg",
+        "file_type": "Image"
+      }
+    ],
+    "estimated_salvageable_value": null,
+    "number_of_livestock_injured": 0,
+    "number_of_livestock_affected": 25,
+    "incident_area_gps_coordinates": "-1.34979, 36.6654794",
+    "gender_of_the_predated_animals": "5",
+    "mitigation_measures_description": [
+      "fencing"
+    ]
+  },
+  "property_destruction_details": null,
+  "claimant_copy_of_id_card_back_side": null,
+  "claimant_copy_of_id_card_front_side": {
+    "file_url": "https://mavuno-files.s3.amazonaws.com/survey-images/f0b1e0a8-df0c-4438-a871-c1d58445c9e4/q_lp_claimant_id_photo/f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_id_photo_34.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ6H3W422R25BFFPT%2F20261119%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261119T135408Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=db4ad529e9c806dd50fad986d869c6c82639ecbef9445d2dab2634905d979015",
+    "file_name": "f0b1e0a8-df0c-4438-a871-c1d58445c9e4_q_lp_claimant_id_photo_34.jpg",
+    "file_type": "Image"
+  },
+  "date_and_time_of_incident_occurrence": "2026-11-13 13:21:00Z"
+}'
+[INFO: 2026-11-19 17:13:39] verification_status Approved
+[INFO: 2026-11-19 17:14:02] Record Check  SELECT idclaims,Claimant,category,county,subcounty,exactlocation,status,claim_identity,unique_identifier,claim_reference_number FROM claims WHERE idclaims = '11534' OR task_id = 'TAS11534' ORDER BY idclaims DESC

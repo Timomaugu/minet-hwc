@@ -1,0 +1,39 @@
+<?php
+
+$curl = curl_init();
+
+curl_setopt_array($curl, array(
+  CURLOPT_URL => 'https://digitalappsuat.jubileekenya.com/api/v1/b2b/general/wildlife/policyPush',
+  CURLOPT_RETURNTRANSFER => true,
+  CURLOPT_ENCODING => '',
+  CURLOPT_MAXREDIRS => 10,
+  CURLOPT_TIMEOUT => 0,
+  CURLOPT_FOLLOWLOCATION => true,
+  CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
+  CURLOPT_CUSTOMREQUEST => 'POST',
+  CURLOPT_POSTFIELDS =>'{
+    "claim_id": "Death_000077",
+    "claimant": "Evan Wakae",
+    "ID_No": "26860354",
+    "KRA_PIN": "A06628890OL",
+    "claim_category": "3501",
+    "county": "Kiambu",
+    "sub_county": "Limuru",
+    "exact_location": "Limuru",
+    "cellphone": "0713017813",
+    "date_reported": "2021-06-28 11:27:29",
+    "service_providers": "Test"
+}
+',
+  CURLOPT_HTTPHEADER => array(
+    'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImp0aSI6IjVmMGU3YmVhZmVhZWYzODViNDkzNDQxZTYwZTBiMDUyZWE0NTJhZDQyYzc2MzQzYWQ3NjUzMjQ2ZDBiZmZkNzg0ZmNiMmM4MzhmMTNhOWE5In0.eyJhdWQiOiIyIiwianRpIjoiNWYwZTdiZWFmZWFlZjM4NWI0OTM0NDFlNjBlMGIwNTJlYTQ1MmFkNDJjNzYzNDNhZDc2NTMyNDZkMGJmZmQ3ODRmY2IyYzgzOGYxM2E5YTkiLCJpYXQiOjE2MzEyNjUxNzMsIm5iZiI6MTYzMTI2NTE3MywiZXhwIjoxNjMxMjY4NzczLCJzdWIiOiI4MjU0Iiwic2NvcGVzIjpbXX0.zBjTXgwoJlfFQrvUnkw6DBsdf3xaMrdcK-kWhiAOwpxJBNoOrYGVX9h6YCyTYa0iHZI85EFxUEivJTkcmegPC1zpLT3ecYcDlR87sF9Xi7kiqWwcvyJ8mRar5OLWqORE6nbOLT3ZHEqBgmMRdNRTWRhpfZNMjHxRO95JMyAFH_Xcoe-6lse1tqBoBjwBmVJRlj604mENWaDOmctN5hcMrUUJQkA0-Xe3WjrIvwV3-ZxVx2K5CZY0P8YoYfctDXq-hz7T_1SyLvLiwsXK_XeFEKyGUi5iZnQiymIsgdOzexV8Ld1SDPoaI3lwthcGNg8_Qcxjwf7zf27DwGwOQ3c2ViQ1wLrDfUZWBYV8i7ZRxYnvVXbwiSjqDV69xBJMil-D9xiw0UwnYacKW6uBiABPqAhXxcnQJwZOWbGM0Di9DlZeswZFM4waiw6r7Qk5Y4iGDlGI619qB1jDzSb9120ImW0P_k2e8m6vHMMEVp9dUrcKYO2gStryFC4n70HXsHqC2GjqI99-t5tmUq17iLZypZo6eCVyd9C1dOpOzjuNCO0QHL60lCnxssrc-RjX4zv0amCFG5-IFPJIHBKK1ANI0B6hj-05ZM9LOhZyDD2ENbC9DuGVyj59H-UK68WJFyy61tagBD5wUqv9cbiJcESefhcGONA_77lo4kcdSIGEf2s',
+    'Content-Type: application/json',
+    'Cookie: XSRF-TOKEN=def5020013a8d4d266068a758ff86e9c9acecc6005be47b0592692afa2f1e136324be7c8e73e5f005d64d50d4a29de0ecea3617e50736b31aea5bff46d8bc929e280076ba442d667e67127b93ba147376dfe23fda0b57ea5be8e97befea1e5064d27ff57d67e07904ede769ab68766139c4739a7731bb6d7a1a9251584342344af49a57f1fc7a5e0ac3a737205b97948b3e819aa7843a22e9b0726b684b495620948eabea05c0fc41b2de04651b1a703e9f85260ce6f86521ac883dd974a0bb192ff520d23f717f4e5ea955b9fd73be6425d3fab6c718f54a762fbc93ae68e14ca453901f06b37baa0ebc44f151869c266ca4fbaf215d3c40bb89d10c60e41610ac078d334a76925b9d2b28d14169f071b938e2541ad7f924b790da0043c2b018404924e04b22f41ad8ab899f249ac8ec18741181e6188e13b182bc77a49ba071e942da2295f8ee5f00139bd2af61ff53dab2412630a7c0026b5b8174b59ec624b13d519'
+  ),
+));
+
+$response = curl_exec($curl);
+
+curl_close($curl);
+echo $response;
+?>

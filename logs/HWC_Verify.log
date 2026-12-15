@@ -1,0 +1,14 @@
+[HWC] 2026-11-15 15:21:01 claims_status accepted for TAS-EXAMPLE-001 (status=PENDING_AIE_REVIEW)
+[HWC] 2026-11-15 15:21:01 claims_status accepted for TAS-EXAMPLE-001 (status=PENDING_AIE_REVIEW)
+[HWC] 2026-11-15 15:21:01 claims_status accepted for TAS-EXAMPLE-003 (status=PENDING_AIE_REVIEW)
+[HWC] 2026-11-15 15:21:01 workflow queued claim=99003 status=PENDING_PS_REVIEW delivery=1
+[HWC] 2026-11-15 15:21:01 workflow queued claim=99003 status=PENDING_PS_REVIEW delivery=2
+[HWC] 2026-11-15 15:21:01 workflow queued claim=99003 status=CLOSED delivery=3
+[HWC] 2026-11-15 15:21:01 workflow queued claim=99003 status=PENDING_CLAIM_ANALYST_REVIEW delivery=4
+[HWC] 2026-11-15 15:23:56 claims_status accepted for TAS-EXAMPLE-001 (status=PENDING_AIE_REVIEW)
+[HWC] 2026-11-15 15:23:56 claims_status accepted for TAS-EXAMPLE-001 (status=PENDING_AIE_REVIEW)
+[HWC] 2026-11-15 15:23:56 claims_status accepted for TAS-EXAMPLE-003 (status=PENDING_AIE_REVIEW)
+[HWC] 2026-11-15 15:23:56 workflow queued claim=99003 status=PENDING_PS_REVIEW delivery=1
+[HWC] 2026-11-15 15:23:56 workflow queued claim=99003 status=PENDING_PS_REVIEW delivery=2
+[HWC] 2026-11-15 15:23:56 workflow queued claim=99003 status=CLOSED delivery=3
+[HWC] 2026-11-15 15:23:56 workflow queued claim=99003 status=PENDING_CLAIM_ANALYST_REVIEW delivery=4
