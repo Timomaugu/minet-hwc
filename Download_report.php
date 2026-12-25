@@ -330,6 +330,11 @@ include_once("config/General.php");
 							$count_kws_analyst="SELECT claim_id FROM kws_form_report WHERE claim_id IN ($kws_analyst)";									
 							$analyst_count_kws=@mysqli_query($dbc,$count_kws_analyst);									
 							$kws_approved_analyst_approved=mysqli_num_rows($analyst_count_kws);
+
+							//AIE APPROVER column: same rule as the AIE desk in fin_team.php - amount, approved status, KWS form and uploaded documents
+							$aie_desk_sql="SELECT idclaims FROM claims WHERE paid > 1 AND status IN('Approved','KWS Verified','Fully Documented') AND idclaims IN (SELECT claim_id FROM kws_form_report) AND idclaims IN (SELECT Claim_id FROM file_upload) $member_qry";
+							$aie_desk_query=@mysqli_query($dbc,$aie_desk_sql);
+							$aie_desk_count=$aie_desk_query ? mysqli_num_rows($aie_desk_query) : 0;
 														
 							//KWS Pending
 							$kws_pen=$all_analyst_completed-$kws_approved_analyst_approved-$kws_approved_analyst_1;
@@ -381,7 +386,7 @@ include_once("config/General.php");
 								<th style="background-color:#00B0F0;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('cvo');?>"> <?php echo number_format($rw_cvos);?></a></th>												
 								<th style="background-color:#00B0F0;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('CONSORTIUM');?>"> <?php echo number_format($consortium_total);?></a></th>												
 								<th style="background-color:#D86DCD;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('KWS');?>"> <?php echo number_format($kws_total);?></a></th>												
-								<th style="background-color:#47D359;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('AIE APPROVER');?>"> <?php echo number_format($kws_approved_analyst_approved);?></a></th>												
+								<th style="background-color:#47D359;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('AIE APPROVER');?>"> <?php echo number_format($aie_desk_count);?></a></th>												
 								<th style="background-color:#47D359;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('PS');?>"><?php echo number_format($aie_aaprover);?></a></th>													
 								<th style="background-color:#47D359;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('CFO');?>"><?php echo number_format($cfo_aaprover);?></a></th>												
 								<th style="background-color:#47D359;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('HOA');?>"><?php echo number_format($hoa_aaprover);?></a></th>												
@@ -409,7 +414,7 @@ include_once("config/General.php");
 								<th style="background-color:#00B0F0;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('CVO Pending');?>"><?php echo number_format($cvo_pending);?></a></th>												
 								<th style="background-color:#00B0F0;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('CONSORTIUM Pending');?>"><?php echo number_format($analyst_pending_claims);?></a></th>												
 								<th style="background-color:#D86DCD;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('KWS Pending');?>"><?php echo number_format($kws_pending_claims);?></a></th>												
-								<th style="background-color:#47D359;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('AIE APPROVER');?>"><?php echo number_format($kws_approved_analyst_approved);?></a></th>												
+								<th style="background-color:#47D359;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('AIE APPROVER');?>"><?php echo number_format($aie_desk_count);?></a></th>												
 								<th style="background-color:#47D359;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('PS');?>"><?php echo number_format($aie_aaprover+$cfo_declined);?></a></th>													
 								<th style="background-color:#47D359;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('CFO');?>"><?php echo number_format($cfo_aaprover);?></a></th>												
 								<th style="background-color:#47D359;color:black;text-align:center;"><a href="bc_claims.php?t=<?php echo base64_encode('all');?>&tc=<?php echo base64_encode('HOA');?>"><?php echo number_format($hoa_aaprover);?></a></th>												

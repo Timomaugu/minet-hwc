@@ -2888,6 +2888,70 @@ if($numscol > 0){
 <?php
 }
 ?>
+<?php
+/* ---------------------------------------------------------------------------
+   Payment details.
+   The invoices row is written by the payment-file upload
+   (payment_file_upload.php): it sets amount_paid, date_paid, status='Paid' and
+   transaction_id, then closes the claim. transaction_id is a single reference
+   column shared by M-Pesa and EFT settlements, so it is labelled "Payment Ref".
+   The whole section is skipped when the claim has no payment row.
+--------------------------------------------------------------------------- */
+$hwc_pay_sql="SELECT amount_paid, date_paid, transaction_id, status FROM invoices WHERE claim_id='$Claimant' AND (status='Paid' OR (transaction_id IS NOT NULL AND transaction_id<>'')) ORDER BY idinvoices DESC LIMIT 1";
+$hwc_pay_qry=@mysqli_query($dbc,$hwc_pay_sql);
+$hwc_pay=$hwc_pay_qry ? @mysqli_fetch_array($hwc_pay_qry,MYSQLI_ASSOC) : null;
+
+if(!empty($hwc_pay)){
+
+	$hwc_mode_qry=@mysqli_query($dbc,"SELECT mode_payment FROM claims WHERE idclaims='$Claimant' LIMIT 1");
+	$hwc_mode_rw=$hwc_mode_qry ? @mysqli_fetch_array($hwc_mode_qry,MYSQLI_ASSOC) : null;
+	$hwc_mode=$hwc_mode_rw ? trim((string)$hwc_mode_rw['mode_payment']) : '';
+	/* Older rows store 1/2 rather than the label (same mapping as receipts.php). */
+	if($hwc_mode==='1'){ $hwc_mode='Mobile Transfer'; }
+	elseif($hwc_mode==='2'){ $hwc_mode='Bank Transfer'; }
+
+	$hwc_ref=trim((string)@$hwc_pay['transaction_id']);
+	$hwc_amt=trim((string)@$hwc_pay['amount_paid']);
+	$hwc_dte=trim((string)@$hwc_pay['date_paid']);
+	$hwc_sts=trim((string)@$hwc_pay['status']);
+?>
+<div class="panel-body">
+    <div class="media">
+        <div class="media-image pull-left">
+            <img src="images/lists.png" alt="payment">
+            <div class="author-info">
+                <strong>Payment</strong><br>
+            </div>
+        </div>
+        <div class="media-body">
+            <h5>Payment Details </h5>
+            <br/>
+
+				<table class="table table-striped table-bordered table-hover" width="100%">
+                   <thead>
+                        <tr>
+                            <th>Amount Paid</th>
+                            <th>Date Paid</th>
+                            <th>Payment Ref</th>
+                            <th>Method</th>
+                            <th>Payment Status</th>
+                        </tr>
+                    </thead>
+					<tr>
+						<th><?php echo $hwc_amt!=='' ? 'Ksh '.htmlspecialchars($hwc_amt,ENT_QUOTES,'UTF-8') : '-';?></th>
+						<th><?php echo $hwc_dte!=='' ? htmlspecialchars($hwc_dte,ENT_QUOTES,'UTF-8') : '-';?></th>
+						<th><?php echo $hwc_ref!=='' ? htmlspecialchars($hwc_ref,ENT_QUOTES,'UTF-8') : '-';?></th>
+						<th><?php echo $hwc_mode!=='' ? htmlspecialchars($hwc_mode,ENT_QUOTES,'UTF-8') : '-';?></th>
+						<th><?php echo $hwc_sts!=='' ? htmlspecialchars($hwc_sts,ENT_QUOTES,'UTF-8') : '-';?></th>
+                    </tr>
+                </table>
+
+        </div>			
+    </div>
+</div>
+<?php
+}
+?>
 </div>
 
 </div>

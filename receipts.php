@@ -229,6 +229,7 @@ if(!empty($inv_no)){
                             <th>Claimant</th>
                             <th>Total Claimed</th>
                             <th>Amount Paid</th>
+                            <th>Payment Ref</th>
 
                         </tr>
                         </thead>
@@ -298,7 +299,14 @@ if(!empty($inv_no)){
 								<th><?php echo @$claim_type;?></th>
 								<th><?php echo @$Claimant_name;?></th> 
 								<th><?php echo 'Ksh '.@number_format($total_sum,2);?></th>
-								<th><?php echo 'Ksh '.@$amount_paid;?></th>			
+								<th><?php echo 'Ksh '.@$amount_paid;?></th>
+								<?php /* Payment reference captured by the payment-file upload
+								         (invoices.transaction_id, column 7 of the uploaded file).
+								         One column serves both M-Pesa and EFT settlements.
+								         A handful of closed claims have none, so show a dash. */ ?>
+								<th><?php echo (isset($transaction_id) && trim((string)$transaction_id)!=='')
+									? htmlspecialchars($transaction_id,ENT_QUOTES,'UTF-8')
+									: '-';?></th>
 
 							</tr>
 							<?php

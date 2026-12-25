@@ -161,7 +161,7 @@ if(empty($claim_type)){
 	}elseif($claim_type=='KWS'){
 		$select_claim_check="SELECT * FROM claims WHERE status IN('KWS Rejected') $member_qry";
 	}elseif($claim_type=='AIE APPROVER'){
-		$select_claim_check="SELECT * FROM claims WHERE status IN('Approved','Fully Documented') $member_qry";
+		$select_claim_check="SELECT * FROM claims WHERE paid > 1 AND status IN('Approved','KWS Verified','Fully Documented') AND idclaims IN (SELECT claim_id FROM kws_form_report) AND idclaims IN (SELECT Claim_id FROM file_upload) $member_qry";
 	}elseif($claim_type=='PS'){
 		$select_claim_check="SELECT * FROM claims WHERE status IN('Approved By AIE', 'Deferred By AIE','Declined By PS') $member_qry";
 	}elseif($claim_type=='CFO'){
@@ -250,7 +250,7 @@ $querysIncidents=@mysqli_query($dbc,$select_claim_check);
 																
 								if($claim_type=='CONSORTIUM'){
 									
-								}elseif($count_nums_ver > 0 AND $claim_type=='AIE APPROVER'){
+								}elseif($claim_type=='AIE APPROVER'){
 									
 									?>
 									<tr>						

@@ -183,12 +183,16 @@ if($_acc_=='CFO' OR $_acc_=='Head of Account'){
         $saless[] = $row['items'];
 	} 
 }elseif($_acc_=='AIE'){
-    $array_finance="'KWS Verified','Declined By CFO','Declined By Finance','Declined'";
+	// An AIE claim must be complete: an amount (paid > 1), an approved/verified
+	// status, a KWS form and at least one uploaded document. Anything missing one
+	// of these is still upstream (analyst/CVO side). Same rule as fin_team.php,
+	// the dashboard count in Downloads.php and the drill-down in bc_claims.php.
+	$aie_where="paid > 1 AND status IN ('Approved','KWS Verified','Fully Documented') AND idclaims IN (SELECT claim_id FROM kws_form_report) AND idclaims IN (SELECT Claim_id FROM file_upload)";
 
-	$selectIncidents="SELECT * FROM claims WHERE paid > 1 AND status IN ($array_finance) ORDER BY idclaims ASC";
+	$selectIncidents="SELECT * FROM claims WHERE $aie_where ORDER BY idclaims ASC";
 	$querysIncidents=@mysqli_query($dbc,$selectIncidents);
 
-	$sql ="SELECT date(datereported)as Dates,count(*)as items FROM claims WHERE paid > 1 AND status IN($array_finance) Group by date(datereported)";
+	$sql ="SELECT date(datereported)as Dates,count(*)as items FROM claims WHERE $aie_where Group by date(datereported)";
 	$result = mysqli_query($dbc,$sql) ;
 
     while ($row = mysqli_fetch_array($result)) { 

@@ -434,7 +434,8 @@ echo '<table border="1">';
 			<th>Paid Amount 2</th>
 			<th>Outstanding Balance pending payment</th>			
 			<th>Status</th>
-			<th>Reason</th>			
+			<th>Reason</th>
+			<th>Payment Ref</th>
 		</tr>';
 	echo $reporttype;
 	
@@ -458,7 +459,17 @@ while($RowsData=mysqli_fetch_array($results)){
 	$querys_claims_animal=@mysqli_query($dbc,$select_claim_animal);
 	$rwClaimant_animal=@mysqli_fetch_array($querys_claims_animal,MYSQLI_ASSOC);
 	$reasons_aimal=$rwClaimant_animal['livestock_species_responsible'];
-	
+
+	/* Payment reference, written by the payment-file upload (payment_file_upload.php)
+	   into invoices.transaction_id. One column serves both M-Pesa and EFT settlements.
+	   A claim can hold more than one invoices row, so take the newest rather than
+	   joining - a join would duplicate claim rows in the report. Blank for claims
+	   that have not been paid, or paid without a reference being captured. */
+	$select_payment_ref="SELECT transaction_id FROM invoices WHERE claim_id='$claim_idclaims' AND transaction_id IS NOT NULL AND transaction_id<>'' ORDER BY idinvoices DESC LIMIT 1";
+	$querys_payment_ref=@mysqli_query($dbc,$select_payment_ref);
+	$rwClaimant_payment_ref=$querys_payment_ref ? @mysqli_fetch_array($querys_payment_ref,MYSQLI_ASSOC) : null;
+	$payment_ref=$rwClaimant_payment_ref ? trim((string)$rwClaimant_payment_ref['transaction_id']) : '';
+
 	if($claim_status=='Reported'){
 		if($paid > 100){
 			$status="Approved";
@@ -514,7 +525,8 @@ while($RowsData=mysqli_fetch_array($results)){
 		<td></td>
 		<td>'. $status.'</td>
 		<td>'. $reasons.'</td>
-		';								
+		<td>'. htmlspecialchars($payment_ref,ENT_QUOTES,'UTF-8').'</td>
+		';
 	echo '</tr>';							
 }
 

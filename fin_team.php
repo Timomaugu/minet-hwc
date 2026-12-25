@@ -164,8 +164,12 @@ $Sublocation=$subsEC;
  * stored in claims.status are the queue markers.
  */
 if($_acc_=='AIE'){
-	// First review stage: claims already approved/verified for finance.
-	$statusClause="status IN ('Approved','KWS Verified','Fully Documented')";
+	// First review stage. An AIE claim must be complete: an amount (paid > 1, added
+	// by the outer $whereClause), an approved/verified status, a KWS form and at
+	// least one uploaded document. Anything missing one of these is still upstream
+	// (analyst/CVO side). The dashboard count in Downloads.php and the drill-down in
+	// bc_claims.php use this same rule, so all three screens agree.
+	$statusClause="status IN ('Approved','KWS Verified','Fully Documented') AND idclaims IN (SELECT claim_id FROM kws_form_report) AND idclaims IN (SELECT Claim_id FROM file_upload)";
 }elseif($_acc_=='PS'){
 	$statusClause="status IN ('Approved By AIE')";
 }elseif($_acc_=='CFO'){
